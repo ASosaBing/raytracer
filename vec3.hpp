@@ -1,7 +1,6 @@
 #ifndef VEC3_HPP
 #define VEC3_HPP
-#include <cmath>;
-#include <iostream>;
+#include "rtweekend.hpp"
 class vec3 {
 public:
 	double e[3];
@@ -48,7 +47,7 @@ public:
 using point3 = vec3;
 
 inline std::ostream& operator<<(std::ostream& out, const vec3& v) {
-	return out << "(" << v.e[0] << ", " << v.e[1] << ", " << v.e[2] << ")";
+	return out << v.e[0] << ' ' << v.e[1] << ' ' << v.e[2];
 }
 
 inline vec3 operator+(const vec3& u, const vec3& v) {
