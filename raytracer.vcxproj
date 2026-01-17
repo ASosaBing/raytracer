@@ -130,10 +130,12 @@
     <ClCompile Include="raytracer.cpp" />
   </ItemGroup>
   <ItemGroup>
+    <ClInclude Include="camera.hpp" />
     <ClInclude Include="color.hpp" />
     <ClInclude Include="hittable.hpp" />
     <ClInclude Include="hittable_list.hpp" />
     <ClInclude Include="interval.hpp" />
+    <ClInclude Include="material.hpp" />
     <ClInclude Include="ray.hpp" />
     <ClInclude Include="rtweekend.hpp" />
     <ClInclude Include="sphere.hpp" />
