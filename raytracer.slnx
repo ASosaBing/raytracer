@@ -1,7 +1,0 @@
-<Solution>
-  <Configurations>
-    <Platform Name="x64" />
-    <Platform Name="x86" />
-  </Configurations>
-  <Project Path="raytracer.vcxproj" Id="07c0eb97-6c38-4d96-bd11-8d0e1cfc1af7" />
-</Solution>

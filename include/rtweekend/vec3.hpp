@@ -1,6 +1,11 @@
 #ifndef VEC3_HPP
 #define VEC3_HPP
+
+
 #include "rtweekend.hpp"
+
+
+
 class vec3 {
 public:
 	double e[3];
@@ -47,6 +52,18 @@ public:
 		auto s = 1e-8;
 		return (std::fabs(e[0]) < s) && (std::fabs(e[1]) < s) && (std::fabs(e[2]) < s);
 	}
+
+
+//random methods
+  static vec3 random() {
+    return vec3(random_double(), random_double(), random_double());
+  }
+
+  static vec3 random(double min, double max) {
+    return vec3(random_double(min, max), random_double(min, max), random_double(min, max));
+  }
+
+
 };
 
 using point3 = vec3;
@@ -90,18 +107,9 @@ inline vec3 unit_vector(const vec3& v) {
 	return v / v.length();
 }
 
-//random methods
-static vec3 random() {
-	return vec3(random_double(), random_double(), random_double());
-}
-
-static vec3 random(double min, double max) {
-	return vec3(random_double(min, max), random_double(min, max), random_double(min, max));
-}
-
 inline vec3 random_unit_vector() {
 	while (true) {
-		auto p = random(-1, 1);
+		auto p = vec3::random(-1, 1);
 		auto lensq = p.length_squared();
 		if (1e-160 < lensq && lensq <= 1)
 			return p / sqrt(lensq);

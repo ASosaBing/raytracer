@@ -1,0 +1,12 @@
+# ninja log v7
+5	808	1769206739968371034	src/CMakeFiles/raytracer.dir/raytracer.cpp.o	4f25b96e11b7a4d
+808	960	1769206740771455473	src/raytracer	2b42eec6bbba81bd
+2	106	1769207144904837808	build.ninja	65fae2c6d39b98cb
+2	106	1769207144902417057	/Users/alexanderj.sosa/CppProjects/raytracer/build/cmake_install.cmake	65fae2c6d39b98cb
+2	106	1769207144903854849	/Users/alexanderj.sosa/CppProjects/raytracer/build/src/cmake_install.cmake	65fae2c6d39b98cb
+5	35161	1769207232648330881	src/CMakeFiles/render	9b7cf54fc090ad36
+5	35161	1769207232648330881	/Users/alexanderj.sosa/CppProjects/raytracer/build/src/CMakeFiles/render	9b7cf54fc090ad36
+6	892	1769207504010887099	src/CMakeFiles/raytracer.dir/raytracer.cpp.o	4f25b96e11b7a4d
+892	1044	1769207504897495440	src/raytracer	2b42eec6bbba81bd
+5	901	1769208410277655908	src/CMakeFiles/raytracer.dir/raytracer.cpp.o	4f25b96e11b7a4d
+901	1055	1769208411174035919	src/raytracer	2b42eec6bbba81bd

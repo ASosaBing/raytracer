@@ -1,0 +1,8 @@
+{
+	"InstallScripts" : 
+	[
+		"/Users/alexanderj.sosa/CppProjects/raytracer/build/cmake_install.cmake",
+		"/Users/alexanderj.sosa/CppProjects/raytracer/build/src/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

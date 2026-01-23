@@ -1,0 +1,8 @@
+[
+{
+  "directory": "/Users/alexanderj.sosa/CppProjects/raytracer/build",
+  "command": "/usr/bin/c++ -I/Users/alexanderj.sosa/CppProjects/raytracer/include -g -arch arm64 -o src/CMakeFiles/raytracer.dir/raytracer.cpp.o -c /Users/alexanderj.sosa/CppProjects/raytracer/src/raytracer.cpp",
+  "file": "/Users/alexanderj.sosa/CppProjects/raytracer/src/raytracer.cpp",
+  "output": "/Users/alexanderj.sosa/CppProjects/raytracer/build/src/CMakeFiles/raytracer.dir/raytracer.cpp.o"
+}
+]

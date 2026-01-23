@@ -1,0 +1,6 @@
+/Users/alexanderj.sosa/CppProjects/raytracer/build/CMakeFiles/edit_cache.dir
+/Users/alexanderj.sosa/CppProjects/raytracer/build/CMakeFiles/rebuild_cache.dir
+/Users/alexanderj.sosa/CppProjects/raytracer/build/src/CMakeFiles/raytracer.dir
+/Users/alexanderj.sosa/CppProjects/raytracer/build/src/CMakeFiles/render.dir
+/Users/alexanderj.sosa/CppProjects/raytracer/build/src/CMakeFiles/edit_cache.dir
+/Users/alexanderj.sosa/CppProjects/raytracer/build/src/CMakeFiles/rebuild_cache.dir
